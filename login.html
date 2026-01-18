@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تسجيل الدخول</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-page">
+    <div class="login-container">
+
+      <div class="logo-box">
+        <img src="logo.png" alt="لوجو الموقع" class="logo">
+        <h2>حجز البصات</h2>
+      </div>
+
+      <div id="loginError" class="error-text"></div>
+
+      <input type="text" id="studentId" placeholder="الرقم الأكاديمي">
+
+      <div class="password-box">
+        <input type="password" id="password" placeholder="كلمة السر">
+        <span class="eye" onclick="togglePassword()">👁️</span>
+      </div>
+
+      <button id="loginBtn">تسجيل الدخول</button>
+
+      <!-- الزر الآن ينقل لصفحة مستقلة -->
+      <a href="register.html" class="create-account">إنشاء حساب</a>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+

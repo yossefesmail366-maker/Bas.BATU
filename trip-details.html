@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تفاصيل الرحلة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="details-page">
+  <div class="details-card">
+
+    <h2 id="tripName"></h2>
+
+    <div class="details-info">
+      <div class="info-item">
+        <span>كود الرحلة</span>
+        <strong id="tripCode"></strong>
+      </div>
+      <div class="info-item">
+        <span>خط الرحلة</span>
+        <strong id="tripLine"></strong>
+      </div>
+      <div class="info-item">
+        <span>اسم السواق</span>
+        <strong id="driverName"></strong>
+      </div>
+      <div class="info-item">
+        <span>المقاعد المتاحة</span>
+        <strong id="seats"></strong>
+      </div>
+    </div>
+
+    <button class="details-btn" onclick="bookTrip()">حجز الرحلة</button>
+    <div id="detailsMsg" class="details-msg"></div>
+
+    <a href="trips.html" class="back-link">رجوع</a>
+
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>إنشاء حساب</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-page">
+  <div class="login-container">
+
+    <div class="logo-box">
+      <img src="logo.png" class="logo">
+      <h2>إنشاء حساب</h2>
+    </div>
+
+    <div id="registerError" class="error-text"></div>
+
+   <input type="text" id="regName" placeholder="الاسم الثلاثي">
+<input type="text" id="regAcademic" placeholder="الرقم الأكاديمي">
+<input type="email" id="regEmail" placeholder="البريد الإلكتروني">
+<input type="text" id="regPhone" placeholder="رقم الهاتف">
+<input type="text" id="regNational" placeholder="الرقم القومي">
+<input type="password" id="regPassword" placeholder="كلمة السر">
+<p id="registerError" class="error"></p>
+<button onclick="register()">إنشاء حساب</button>
+
+
+    <a href="login.html" class="create-account">رجوع لتسجيل الدخول</a>
+
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

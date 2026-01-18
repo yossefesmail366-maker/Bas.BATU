@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>الملف الشخصي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="trips-page">
+
+  <div class="top-bar">
+    <h2>الملف الشخصي</h2>
+    <button onclick="logout()" style="background:#e74c3c;color:#fff;">خروج</button>
+  </div>
+
+  <div class="details-card">
+
+    <img id="profileImg" src="default.png" style="width:120px;height:120px;border-radius:50%;margin-bottom:15px;">
+    <input type="file" onchange="changeImage(event)">
+
+    <h3 id="profileName"></h3>
+    <p id="profileAcademic"></p>
+
+    <input type="password" id="newPass" placeholder="كلمة سر جديدة">
+    <button onclick="changePassword()">تغيير كلمة السر</button>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
+
+
+
